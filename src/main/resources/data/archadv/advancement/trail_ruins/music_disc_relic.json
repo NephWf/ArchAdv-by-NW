@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:music_disc_relic"
+    },
+    "title": {
+      "translate": "advancements.archadv.music_disc_relic.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.music_disc_relic.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "music_disc_relic": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:music_disc_relic"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "music_disc_relic"
+    ]
+  ],
+  "parent": "archadv:trail_ruins/root"
+}

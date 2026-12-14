@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:suspicious_sand"
+    },
+    "title": {
+      "translate": "advancements.archadv.desert_well.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.desert_well.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "brewer_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:brewer_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "arms_up_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:arms_up_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "brewer_pottery_sherd",
+      "arms_up_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:root"
+}

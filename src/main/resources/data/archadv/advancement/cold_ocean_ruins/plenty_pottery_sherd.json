@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:plenty_pottery_sherd"
+    },
+    "title": {
+      "translate": "advancements.archadv.plenty_pottery_sherd.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.plenty_pottery_sherd.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "plenty_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:plenty_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "plenty_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:cold_ocean_ruins/root"
+}

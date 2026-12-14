@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:prize_pottery_sherd"
+    },
+    "title": {
+      "translate": "advancements.archadv.prize_pottery_sherd.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.prize_pottery_sherd.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "prize_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:prize_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "prize_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:desert_pyramid/root"
+}

@@ -1,0 +1,68 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:suspicious_gravel"
+    },
+    "title": {
+      "translate": "advancements.archadv.cold_ocean_ruins.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.cold_ocean_ruins.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "plenty_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:plenty_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "mourner_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mourner_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "explorer_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:explorer_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "blade_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:blade_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "plenty_pottery_sherd",
+      "mourner_pottery_sherd",
+      "explorer_pottery_sherd",
+      "blade_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:root"
+}

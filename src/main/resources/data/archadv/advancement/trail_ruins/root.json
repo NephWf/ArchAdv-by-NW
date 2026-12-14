@@ -1,0 +1,156 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:suspicious_gravel"
+    },
+    "title": {
+      "translate": "advancements.archadv.trail_ruins.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.trail_ruins.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "music_disc_relic": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:music_disc_relic"
+          }
+        ]
+      }
+    },
+    "wayfinder_armor_trim_smithing_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wayfinder_armor_trim_smithing_template"
+          }
+        ]
+      }
+    },
+    "shaper_armor_trim_smithing_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:shaper_armor_trim_smithing_template"
+          }
+        ]
+      }
+    },
+    "raiser_armor_trim_smithing_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:raiser_armor_trim_smithing_template"
+          }
+        ]
+      }
+    },
+    "host_armor_trim_smithing_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:host_armor_trim_smithing_template"
+          }
+        ]
+      }
+    },
+    "howl_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:howl_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "friend_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:friend_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "sheaf_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:sheaf_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "danger_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:danger_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "burn_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:burn_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "heart_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heart_pottery_sherd"
+          }
+        ]
+      }
+    },
+    "heartbreak_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heartbreak_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "music_disc_relic",
+      "wayfinder_armor_trim_smithing_template",
+      "shaper_armor_trim_smithing_template",
+      "raiser_armor_trim_smithing_template",
+      "host_armor_trim_smithing_template",
+      "howl_pottery_sherd",
+      "friend_pottery_sherd",
+      "sheaf_pottery_sherd",
+      "danger_pottery_sherd",
+      "burn_pottery_sherd",
+      "heart_pottery_sherd",
+      "heartbreak_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:root"
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:howl_pottery_sherd"
+    },
+    "title": {
+      "translate": "advancements.archadv.howl_pottery_sherd.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.howl_pottery_sherd.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "howl_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:howl_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "howl_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:trail_ruins/root"
+}

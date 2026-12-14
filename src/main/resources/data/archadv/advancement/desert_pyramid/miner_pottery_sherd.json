@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:miner_pottery_sherd"
+    },
+    "title": {
+      "translate": "advancements.archadv.miner_pottery_sherd.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.miner_pottery_sherd.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "miner_pottery_sherd": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:miner_pottery_sherd"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "miner_pottery_sherd"
+    ]
+  ],
+  "parent": "archadv:desert_pyramid/root"
+}

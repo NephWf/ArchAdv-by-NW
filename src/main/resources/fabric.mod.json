@@ -1,0 +1,11 @@
+{
+ "schemaVersion": 1,
+ "id": "archadv",
+ "version": "${version}",
+ "name": "Archaeology Advancements by NephWolf",
+ "description": "Adds an Archaeology advancement tab with every rare archaeology item, grouped by structure.",
+ "authors": ["NephWolf"],
+ "license": "GPL-3.0-or-later",
+ "environment": "*",
+ "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.4", "java": ">=25" }
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wayfinder_armor_trim_smithing_template"
+    },
+    "title": {
+      "translate": "advancements.archadv.wayfinder_armor_trim_smithing_template.title"
+    },
+    "description": {
+      "translate": "advancements.archadv.wayfinder_armor_trim_smithing_template.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "wayfinder_armor_trim_smithing_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wayfinder_armor_trim_smithing_template"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "wayfinder_armor_trim_smithing_template"
+    ]
+  ],
+  "parent": "archadv:trail_ruins/root"
+}
